@@ -191,7 +191,7 @@ export default function Dashboard({
             </div>
           </section>
 
-          <section className="graph-section">
+          <section className="graph-section hidden lg:block">
             <div className="graph-heading">
               <div>
                 <div className="eyebrow">THE WEB ECOSYSTEM</div>
