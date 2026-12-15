@@ -455,6 +455,25 @@ export default function Dashboard({
             </div>
           </section>
 
+          <section className="contact-section" aria-labelledby="contact-heading">
+            <div className="contact-copy">
+              <div className="eyebrow">LET'S CONNECT</div>
+              <h3 id="contact-heading">Contact &amp; Feedback</h3>
+              <p>A small question. A suggestion. Or just hello.</p>
+              <p className="contact-description">
+                Have feedback, spotted something we could improve, or want to connect
+                with us? We'd love to hear from you.
+              </p>
+            </div>
+            <a
+              className="contact-email"
+              href="mailto:hello@celetious.com"
+              aria-label="Email hello@celetious.com"
+            >
+              hello@celetious.com <span aria-hidden="true">↗</span>
+            </a>
+          </section>
+
           <footer className="page-footer">
             <span>WEB DEVELOPMENT ATLAS</span>
             <span>Built for learning. Designed for clarity.</span>
